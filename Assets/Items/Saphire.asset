@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c211a0c622bb568468bc4033e241673c, type: 3}
+  m_Name: Saphire
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  itemName: "\u0421\u0430\u043F\u0444\u0438\u0440"
+  itemType: 2
+  itemIcon: {fileID: -4499023300297675898, guid: f746212536e964541861cadb2e6e7522, type: 3}
+  isStackable: 1
+  maxStackSize: 999
+  itemDescription: "\u0414\u0440\u0430\u0433\u043E\u0446\u0435\u043D\u043D\u044B\u0439
+    \u043A\u0430\u043C\u0435\u043D\u044C"
+  isConsumable: 0

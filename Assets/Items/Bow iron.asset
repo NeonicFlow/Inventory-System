@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c211a0c622bb568468bc4033e241673c, type: 3}
+  m_Name: Bow iron
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  itemName: "\u0416\u0435\u043B\u0435\u0437\u043D\u044B\u0439 \u043B\u0443\u043A"
+  itemType: 0
+  itemIcon: {fileID: -8832220189160679793, guid: 3947ea6bb97868749a982b4077439f01, type: 3}
+  isStackable: 0
+  maxStackSize: 1
+  itemDescription: "\u041E\u0431\u044B\u0447\u043D\u044B\u0439 \u043B\u0443\u043A"
+  isConsumable: 0
